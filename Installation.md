@@ -26,9 +26,14 @@ All of the repositories are available from https://download.osmc.tv/dev/anxdpani
 
 **Unofficial** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)) ([FAQ](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
 - [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
+- Download and install the `repository.yt.unofficial-x.x.x.zip` file
 
 ## In Development Versions
 
-**Repository zip files** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file))
+**Official Testing** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file))
 - [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
+- Download and install the `repository.yt.testing_official-x.x.x.zip` file
 
+**Unofficial Testing** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)) ([FAQ](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
+- [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
+- Download and install the `repository.yt.testing_unofficial-x.x.x.zip` file
