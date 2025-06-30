@@ -19,21 +19,19 @@ All of the repositories are available from https://download.osmc.tv/dev/anxdpani
     * Add `https://download.osmc.tv/dev/anxdpanic/repositories/` as a source using Kodi's [file manager](https://kodi.wiki/view/File_manager), then [install the repository](https://kodi.wiki/view/HOW-TO:Install_add-ons_from_zip_files) from the source that was created.
 
 
-## Stable Versions
+### Stable Versions
 
 **Official** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager))
 - Available from Kodi's official add-on repository
 
 **Unofficial** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)) ([FAQ](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
-- [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
-- Download and install the `repository.yt.unofficial-x.x.x.zip` file
+- Download and install the [repository.yt.unofficial-x.x.x.zip](https://ftp.fau.de/osmc/osmc/download/dev/anxdpanic/repositories/repository.yt.unofficial-2.0.7.zip) file
 
-## In Development Versions
+
+### Development Versions
 
 **Official Testing** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file))
-- [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
-- Download and install the `repository.yt.testing_official-x.x.x.zip` file
+- Download and install the [repository.yt.testing_official-x.x.x.zip](https://ftp.fau.de/osmc/osmc/download/dev/anxdpanic/repositories/repository.yt.testing_official-2.0.7.zip) file
 
 **Unofficial Testing** ([HOW-TO: Install](https://kodi.wiki/view/Add-on_manager#How_to_install_from_a_ZIP_file)) ([FAQ](https://github.com/anxdpanic/plugin.video.youtube/wiki/FAQ#difference-between-the-official-and-unofficial-versions))
-- [Repositories](https://download.osmc.tv/dev/anxdpanic/repositories/)
-- Download and install the `repository.yt.testing_unofficial-x.x.x.zip` file
+- Download and install the [repository.yt.testing_unofficial-x.x.x.zip](https://ftp.fau.de/osmc/osmc/download/dev/anxdpanic/repositories/repository.yt.testing_unofficial-2.0.7.zip) file
